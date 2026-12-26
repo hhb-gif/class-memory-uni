@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "classroom",
+    "no": "01",
+    "name": "课堂",
+    "en": "CLASSROOM",
+    "blurb": "圆桌、讲台和没合上的电脑"
+  },
+  {
+    "slug": "events",
+    "no": "02",
+    "name": "班会与活动",
+    "en": "ACTIVITIES",
+    "blurb": "团日、学习会、心理活动和答辩现场"
+  },
+  {
+    "slug": "sports",
+    "no": "03",
+    "name": "运动",
+    "en": "SPORTS",
+    "blurb": "篮球场、跑道和加油声"
+  },
+  {
+    "slug": "volunteer",
+    "no": "04",
+    "name": "志愿",
+    "en": "VOLUNTEER",
+    "blurb": "红马甲和喜上茶舍门口"
+  },
+  {
+    "slug": "group",
+    "no": "05",
+    "name": "合影",
+    "en": "TOGETHER",
+    "blurb": "校门口、教室里和镜头前"
+  },
+  {
+    "slug": "honors",
+    "no": "06",
+    "name": "荣誉",
+    "en": "HONORS",
+    "blurb": "证书背后，一件一件做成的事"
+  }
+]

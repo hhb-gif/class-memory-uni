@@ -1,0 +1,11 @@
+raw/
+dist/
+assets/fonts/
+assets/photo-meta.json
+reports/screenshots/
+build/
+node_modules/
+__pycache__/
+*.pyc
+.superpowers/
+temp/
